@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>group</key>
+		<string></string>
+		<key>name</key>
+		<string>P1</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p1-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string></string>
+		<key>name</key>
+		<string>P2</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p2-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string></string>
+		<key>name</key>
+		<string>P3</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p3-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Blekinge</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4blek-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Dalarna</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4dala-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Gotland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4gotl-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Gävleborg</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4gavl-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Göteborg</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4gbg-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Halland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4hall-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Jämtland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4jmtl-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Jönköping</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4jkpg-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Kalmar</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4kalm-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Kristianstad</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4krist-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Kronoberg</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4kron-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Malmöhus</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4malm-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Norrbotten</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4nbtn-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Sjuhärad</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4sju-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Skaraborg</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4skbg-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Stockholm</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4sth-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Sörmland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4sorm-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Uppland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4uppl-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Värmland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4vrml-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Väst</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4vast-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Västerbotten</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4vbtn-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Västernorrland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4vnrl-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Västmanland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4vstm-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Örebro</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4oreb-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>P4 lokalt</string>
+		<key>name</key>
+		<string>P4 Östergötland</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4ostg-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>Övriga kanaler</string>
+		<key>name</key>
+		<string>Ekot sänder direkt</string>
+		<key>url</key>
+		<string>https://live1.sr.se/ekotdirekt-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>Övriga kanaler</string>
+		<key>name</key>
+		<string>P3 Din gata</string>
+		<key>url</key>
+		<string>https://live1.sr.se/dingata-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>Övriga kanaler</string>
+		<key>name</key>
+		<string>P4 Digital</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4digi-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string></string>
+		<key>name</key>
+		<string>P4 Plus</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p4plus-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>Övriga kanaler</string>
+		<key>name</key>
+		<string>P6</string>
+		<key>url</key>
+		<string>https://live1.sr.se/p6-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>Övriga kanaler</string>
+		<key>name</key>
+		<string>Radioapans knattekanal</string>
+		<key>url</key>
+		<string>https://live1.sr.se/knattekanalen-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>Övriga kanaler</string>
+		<key>name</key>
+		<string>Sameradion</string>
+		<key>url</key>
+		<string>https://live1.sr.se/sameradion-aac-128</string>
+	</dict>
+	<dict>
+		<key>group</key>
+		<string>Övriga kanaler</string>
+		<key>name</key>
+		<string>Sveriges Radio Finska</string>
+		<key>url</key>
+		<string>https://live1.sr.se/finska-aac-128</string>
+	</dict>
+</array>
+</plist>
