@@ -19,7 +19,7 @@ Direktsändningarna kräver internetanslutning.
 
 ## Installera
 
-1. Packa upp zip-filen om du har fått Menyradio som arkiv. För att skapa appen från källkoden, följ bygginstruktionerna nedan.
+1. Hämta [Menyradio-1.0.zip](https://github.com/Caripson/Menyradio/releases/download/v1.0/Menyradio-1.0.zip) och packa upp den. Zip-filen innehåller samma app för Intel och Apple Silicon.
 2. Dra `Menyradio.app` till **Program** och öppna appen därifrån.
 3. Godkänn första starten om macOS ber om det. Menyradio är ad hoc-signerad och saknar Apple-notarisering. Om macOS blockerar appen och du litar på källan, öppna **Systeminställningar → Integritet och säkerhet** efter startförsöket. Klicka på **Öppna ändå** och bekräfta att du vill öppna Menyradio. På äldre macOS-versioner kan inställningen heta **Säkerhet och integritet**. [Apples anvisningar för att öppna en blockerad app](https://support.apple.com/sv-se/102445)
 4. Klicka på radioikonen i menyraden och välj en station under **Kanal**. Uppspelningen börjar direkt.
