@@ -1,5 +1,7 @@
 # Menyradio
 
+[Besök nedladdningssidan för Menyradio](https://caripson.github.io/Menyradio/)
+
 Menyradio är en fristående macOS-app för att lyssna på Sveriges Radio direkt från menyraden. Den är inspirerad av **Svensk Radio**, en klassisk Mac-app som fanns i Mac App Store för ungefär 14 år sedan. Menyradio kom till när den gamla appen nyligen slutade fungera efter många år utan uppdateringar. [Den ursprungliga App Store-länken till Svensk Radio](https://apps.apple.com/se/app/svensk-radio/id469403276?mt=12)
 
 Välj P1, P2, P3, en lokal P4-kanal eller en av de övriga kanalerna. Du kan ändra volym och starta eller stoppa uppspelningen direkt i menyn. Appen kommer ihåg kanal och volym mellan starterna.

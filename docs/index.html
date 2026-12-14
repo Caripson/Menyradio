@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101021">
+  <meta name="description" content="Ladda ner Menyradio för Mac och lyssna på Sveriges Radio direkt från menyraden. För Intel och Apple Silicon.">
+  <title>Menyradio – Svensk radio direkt i menyraden</title>
+  <link rel="icon" type="image/png" href="ikon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header frame">
+    <a class="brand" href="./"><img src="ikon.png" width="32" height="32" alt="">Menyradio</a>
+    <nav aria-label="Huvudmeny">
+      <a href="#installera">Installation</a>
+      <a href="https://github.com/Caripson/Menyradio">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero frame" aria-labelledby="huvudrubrik">
+      <div class="hero-copy">
+        <h1 id="huvudrubrik">Svensk radio<br>direkt i<br><span>menyraden.</span></h1>
+        <p>Lyssna på P1, P2, P3 och din lokala P4-kanal direkt från menyraden på din Mac.</p>
+        <a class="download" href="https://github.com/Caripson/Menyradio/releases/download/v1.0/Menyradio-1.0.zip">
+          <span class="download-icon" aria-hidden="true">↓</span>Ladda ner för Mac
+        </a>
+        <p class="download-details"><a href="https://github.com/Caripson/Menyradio/releases/tag/v1.0">Version 1.0</a><span aria-hidden="true">·</span> Intel och Apple Silicon</p>
+      </div>
+      <figure class="preview">
+        <img src="menyradio.jpg" width="1448" height="1086" alt="Menyradio med kanalmenyn öppen. Där syns P1, P2, P3, P4 Plus och lokala P4-kanaler." fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="details frame" id="installera" aria-labelledby="installationsrubrik">
+      <div class="details-heading">
+        <h2 id="installationsrubrik">Installera Menyradio</h2>
+        <p>Intel från macOS Sierra 10.12.<br>Apple Silicon från macOS Big Sur 11.</p>
+      </div>
+      <div class="instructions">
+        <ol>
+          <li>Packa upp zip-filen och dra <strong>Menyradio.app</strong> till <strong>Program</strong>.</li>
+          <li>Öppna appen. Om macOS blockerar första starten och du litar på källan, gå till <strong>Systeminställningar → Integritet och säkerhet</strong> och klicka på <strong>Öppna ändå</strong>.</li>
+          <li>Klicka på radioikonen i menyraden och välj en station under <strong>Kanal</strong>.</li>
+        </ol>
+        <p class="support">Appen är ad hoc-signerad och saknar Apple-notarisering. <a href="https://support.apple.com/sv-se/102445">Apples guide för första starten ↗</a></p>
+      </div>
+    </section>
+
+    <section class="details frame" aria-labelledby="stromrubrik">
+      <div class="details-heading">
+        <h2 id="stromrubrik">Byt adress på en liveström</h2>
+      </div>
+      <div class="instructions">
+        <p>Om en kanal byter adress kan du uppdatera den direkt i Menyradio. Välj kanalen, öppna <strong>Kanalinställningar…</strong> och spara den nya HTTPS-adressen. I samma dialog kan du återställa standardadressen.</p>
+        <a href="https://om.sverigesradio.se/lankar-till-ljudstrommar-for-alla-kanaler">Sveriges Radios länkar till ljudströmmar ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer frame">
+    <p>Ett fristående projekt inspirerat av Mac-appen Svensk Radio.</p>
+    <nav aria-label="Projektlänkar">
+      <a href="https://github.com/Caripson/Menyradio">Källkod</a>
+      <a href="https://github.com/Caripson/Menyradio/releases">Versioner</a>
+      <a href="https://github.com/Caripson/Menyradio/issues">Rapportera problem</a>
+      <a href="https://github.com/Caripson/Menyradio/blob/main/LICENSE">MIT-licens</a>
+    </nav>
+  </footer>
+</body>
+</html>
